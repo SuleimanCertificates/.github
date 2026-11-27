@@ -7,11 +7,11 @@
 # Suleiman Certificates
 
 [![Live Showcase Website](https://img.shields.io/badge/Live%20Showcase-suleimancertificates.github.io-2ea44f?style=flat&logo=googlechrome)](https://suleimancertificates.github.io/)
-[![Total Certificates](https://img.shields.io/badge/Verified%20Certificates-34%20Total-0070f3?style=flat&logo=codewars)](https://suleimancertificates.github.io/)
+[![Total Certificates](https://img.shields.io/badge/Verified%20Certificates-35%20Total-0070f3?style=flat&logo=codewars)](https://suleimancertificates.github.io/)
 [![Master Data Vault](https://img.shields.io/badge/Data%20Vault-SuleimanCertificates-6f42c1?style=flat&logo=databricks)](https://github.com/SuleimanCertificates/SuleimanCertificates)
 [![Author](https://img.shields.io/badge/Author-Suleiman%20Hajizadeh-black?style=flat&logo=github)](https://github.com/SuleimanHajizadeh)
 
-Mərkəzləşdirilmiş təşkilat portalı: Süleyman Hacızadə tərəfindən Süni İntellekt, Bioinformatika, Kompüter Elmləri, Məlumat Analitikası və Sahibkarlıq sahələrində qazanılmış 34 rəsmi beynəlxalq sertifikat, akkreditasiya və akademik nailiyyətlərin elektron reyestri.
+Mərkəzləşdirilmiş təşkilat portalı: Süleyman Hacızadə tərəfindən Süni İntellekt, Bioinformatika, Kompüter Elmləri, Məlumat Analitikası və Sahibkarlıq sahələrində qazanılmış 35 rəsmi beynəlxalq sertifikat, akkreditasiya və akademik nailiyyətlərin elektron reyestri.
 
 ---
 
@@ -32,7 +32,7 @@ Bu layihə iki əsas arxitektur hissədən ibarətdir:
 
 ### 2. [SuleimanCertificates](https://github.com/SuleimanCertificates/SuleimanCertificates)
 **Mərkəzi Məlumat Bazası, Rəsmi Sənədlər və REST API**
-* **data/**: 34 sertifikatın ikidilli strukturlaşdırılmış JSON verilənlər bazası və formal JSON sxemi
+* **data/**: 35 sertifikatın ikidilli strukturlaşdırılmış JSON verilənlər bazası və formal JSON sxemi
 * **documents/**: Orijinal rəsmi PDF sənədləri və yüksək keyfiyyətli JPG/PNG sertifikat təsvirləri
 * **backend/**: Node.js və Express əsaslı REST API servisi
 * **Docker**: İstehsalat mühiti üçün konteyner konfiqurasiyası
@@ -45,7 +45,7 @@ Bu layihə iki əsas arxitektur hissədən ibarətdir:
 | Sahə | Sayı | Əsas Qurumlar |
 |---|---|---|
 | **Süni İntellekt & Machine Learning** | 6 | Stanford Online, DeepLearning.AI, Imperial College London, Cisco |
-| **Bioinformatika & Səhiyyə** | 8 | UC San Diego, University of Cambridge, KAUST, Solvien, NEXAGEN RTP |
+| **Bioinformatika & Səhiyyə** | 9 | UC San Diego, University of Cambridge, KAUST, IMB / AMEA, Solvien, NEXAGEN RTP |
 | **Kompüter Elmləri & İT** | 5 | Holberton School Baku, Cisco Networking Academy, Linux Foundation |
 | **Məlumat Elmləri & Riyaziyyat** | 3 | Johns Hopkins University, Cisco Data Science & Analytics |
 | **Startap, Hakaton & Biznes** | 7 | NASA Space Apps, IE University & SABAH.academy, ASAN xidmət & IDEA, AEİK |
